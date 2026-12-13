@@ -25,6 +25,20 @@ If there is a chance that this tech can be vulnerable then find what it is.
 
 ---
 
+## Featured Projects
+
+| Project | What it is |
+|---|---|
+| [Honeypot](https://github.com/Aaryan1809/Honeypot) | Local-only honeypot and threat-intel lab: decoy web sensor, sanitised event pipeline, threat model, 80+ tests |
+| [Sub-Domain-Finder](https://github.com/Aaryan1809/Sub-Domain-Finder) | Passive subdomain recon from Certificate Transparency logs (crt.sh) |
+| [LocalFlow](https://github.com/Aaryan1809/wisperflow_local) | Offline push-to-talk dictation for Windows, powered by Whisper. No cloud, no API keys |
+| [The Dilemma](https://github.com/Aaryan1809/prisoners_dilemma_game) | Two-phone Prisoner's Dilemma game: 10 secret choices, trust or betray |
+| [Outreach Assistant](https://github.com/Aaryan1809/Linkedin-Plugin) | Browser extension that drafts one thoughtful LinkedIn message, never auto-sends |
+| [FoodLink 2.0](https://github.com/Aaryan1809/foodlink2.0) | Food-waste redistribution platform prototype with role-based dashboards |
+| [Terminal Portfolio](https://github.com/Aaryan1809/aaryansoni) | My portfolio as a terminal: type commands to explore |
+
+---
+
 ## Find Me
 
 <p align="center">
